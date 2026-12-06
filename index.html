@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pranklinne Devadass — Software Test Engineer</title>
+    <meta
+      name="description"
+      content="Pranklinne Devadass is a software test engineer in Rawang, Malaysia. Functional, system, SIT and UAT testing, defect reporting, and Playwright regression."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Outfit:wght@360;480;560&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="nav">
+      <a class="mark" href="#top">Pranklinne</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#work">Systems</a>
+        <a href="#experience">Experience</a>
+        <a href="#kit">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-mail" href="mailto:pranklinne1025@gmail.com">Email</a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Software test engineer · Rawang, Selangor</p>
+          <h1>Pranklinne <em>Devadass</em></h1>
+          <p class="lede">
+            I test the path the happy path forgot. Three years of functional,
+            system, integration and UAT work — and a forensic habit of writing
+            down exactly what happened, so a developer can reproduce it.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="Pranklinne_Devadass_CV.docx" download="Pranklinne_Devadass_CV.docx">Download CV</a>
+            <a class="btn btn-ghost" href="#work">Systems I have tested</a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+          <ul class="stats">
+            <li><strong>3+ yrs</strong><span>QA on the systems below</span></li>
+            <li><strong>ST · SIT · UAT</strong><span>Smoke, system, integration, acceptance</span></li>
+            <li><strong>First class</strong><span>Dean’s list, every semester</span></li>
+          </ul>
+        </div>
+
+        <article class="ticket" aria-label="Sample defect report">
+          <header class="ticket-top">
+            <span class="mono">DEF-217</span>
+            <span class="sev">High</span>
+            <span class="status">Open</span>
+          </header>
+          <h2>Approval stays Pending after submit</h2>
+          <dl>
+            <div>
+              <dt>Where</dt>
+              <dd>Sample only · not a client build</dd>
+            </div>
+            <div>
+              <dt>Steps</dt>
+              <dd>Open a pending record. Add a note. Submit approval.</dd>
+            </div>
+            <div>
+              <dt>Expected</dt>
+              <dd>Status becomes Approved. An audit row is stored.</dd>
+            </div>
+            <div>
+              <dt>Actual</dt>
+              <dd>Status stays Pending. No audit row. A refresh does not fix it.</dd>
+            </div>
+          </dl>
+          <p class="ticket-note">A sample of how a defect leaves my desk. Not a client ticket.</p>
+        </article>
+      </section>
+
+      <section class="work" id="work">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Selected systems</p>
+            <h2>Where a wrong record is not a small bug.</h2>
+          </div>
+          <p class="section-note">Choose a system. The notes are the testing, not a feature list.</p>
+        </div>
+
+        <div class="work-layout">
+          <ol class="index" id="project-list">
+            <li>
+              <button type="button" class="row is-active" data-project="campus">
+                <span class="num">01</span>
+                <span class="row-copy">
+                  <span class="row-title">Campus management</span>
+                  <span class="row-meta">Akal Aspirasi · quality analyst</span>
+                </span>
+                <span class="year">2022–23</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="row" data-project="crm">
+                <span class="num">02</span>
+                <span class="row-copy">
+                  <span class="row-title">CRM</span>
+                  <span class="row-meta">Pernec · software tester</span>
+                </span>
+                <span class="year">2023–25</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="row" data-project="vetting">
+                <span class="num">03</span>
+                <span class="row-copy">
+                  <span class="row-title">e-Vetting 3.0</span>
+                  <span class="row-meta">Named on the CV</span>
+                </span>
+                <span class="year">Project</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="row" data-project="registry">
+                <span class="num">04</span>
+                <span class="row-copy">
+                  <span class="row-title">Corporate registry</span>
+                  <span class="row-meta">Named on the CV</span>
+                </span>
+                <span class="year">Project</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="row" data-project="mimos">
+                <span class="num">05</span>
+                <span class="row-copy">
+                  <span class="row-title">Current bench</span>
+                  <span class="row-meta">MIMOS Network · test engineer</span>
+                </span>
+                <span class="year">Now</span>
+              </button>
+            </li>
+          </ol>
+
+          <article class="preview" id="preview" aria-live="polite">
+            <div class="swatch swatch-campus" data-swatch="campus">
+              <span class="swatch-kicker">TC · CAMPUS</span>
+              <span class="swatch-label">Pass the module. Then the day after a fix.</span>
+            </div>
+            <div class="swatch swatch-crm" data-swatch="crm" hidden>
+              <span class="swatch-kicker">TC · CRM</span>
+              <span class="swatch-label">If the business cannot run it, UAT did not pass.</span>
+            </div>
+            <div class="swatch swatch-vetting" data-swatch="vetting" hidden>
+              <span class="swatch-kicker">TC · VETTING</span>
+              <span class="swatch-label">Named on the CV. No employer, no invented scope.</span>
+            </div>
+            <div class="swatch swatch-registry" data-swatch="registry" hidden>
+              <span class="swatch-kicker">TC · REGISTRY</span>
+              <span class="swatch-label">The system is real. A module list would be a guess.</span>
+            </div>
+            <div class="swatch swatch-mimos" data-swatch="mimos" hidden>
+              <span class="swatch-kicker">TC · NOW</span>
+              <span class="swatch-label">Requirements in. A regression net on the way out.</span>
+            </div>
+            <div class="preview-copy">
+              <p class="preview-kicker" id="preview-kicker">Akal Aspirasi · Dec 2022 – Jun 2023</p>
+              <h3 id="preview-title">Total Campus Management System</h3>
+              <p id="preview-body">
+                Black-box testing on a campus system: smoke and sanity before a build was trusted, regression before a release, and a written record of what was still open.
+              </p>
+              <ul id="preview-points">
+                <li>Test cases, scripts, reports and test data prepared from the requirements.</li>
+                <li>Functional and non-functional defects documented, not just mentioned in chat.</li>
+                <li>Daily and weekly bug reports so module leads could see progress.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="method" id="method">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">How I test</p>
+            <h2>A requirement that can be read two ways gets two tests.</h2>
+          </div>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="num">01</span>
+            <h3>Read it until it breaks</h3>
+            <p>I sit with system analysts, business analysts and developers until a rule is specific enough to pass or fail.</p>
+          </li>
+          <li>
+            <span class="num">02</span>
+            <h3>Design the cases</h3>
+            <p>Happy path, the obvious no, and the awkward middle: wrong role, empty data, a second submit, a record that already exists.</p>
+          </li>
+          <li>
+            <span class="num">03</span>
+            <h3>Write the defect</h3>
+            <p>Steps, data, expected, actual, and what it blocks. JIRA or Bugzilla, worded so nobody needs a meeting to see it.</p>
+          </li>
+          <li>
+            <span class="num">04</span>
+            <h3>Check it still works</h3>
+            <p>Sanity after a fix. Regression before a release. At MIMOS, Playwright covers regression so existing behaviour stays stable after a change.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="experience" id="experience">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Experience</p>
+            <h2>QA first. Evidence before that.</h2>
+          </div>
+        </div>
+        <ol class="jobs">
+          <li>
+            <div class="when">
+              <span>Apr 2026 — now</span>
+              <span>MIMOS Network</span>
+            </div>
+            <div>
+              <h3>Software Test Engineer</h3>
+              <p class="org">MIMOS Network Sdn Bhd</p>
+              <p>
+                I prepare functional and UAT cases from system requirements, and run sanity, system and functional testing. Defects are logged and tracked in Bugzilla with the development team. Playwright covers regression, so a change is less likely to break behaviour that already passed.
+              </p>
+            </div>
+          </li>
+          <li>
+            <div class="when">
+              <span>Jul 2023 — Nov 2025</span>
+              <span>Two years on delivery</span>
+            </div>
+            <div>
+              <h3>Software Tester</h3>
+              <p class="org">Pernec Integrated Network System</p>
+              <p>
+                System testing, SIT and UAT, including the CRM. Defects were logged, prioritised and tracked in JIRA. I joined integration, testing, project-status, data-migration, system-verification, train-the-trainer and UAT meetings, wrote the CRM training manuals, and carried updates between the technical team and the business.
+              </p>
+            </div>
+          </li>
+          <li>
+            <div class="when">
+              <span>Dec 2022 — Jun 2023</span>
+              <span>First QA role</span>
+            </div>
+            <div>
+              <h3>Quality Analyst</h3>
+              <p class="org">Akal Aspirasi Sdn Bhd</p>
+              <p>
+                Black-box, smoke, sanity and regression testing on the Total Campus Management System. I wrote test cases, scripts, reports and test data, ran ST and SIT with module leads, and sent daily and weekly bug reports while coordinating fixes with developers and business users.
+              </p>
+            </div>
+          </li>
+          <li>
+            <div class="when">
+              <span>Mar 2018 – May 2019</span>
+              <span>Internship May – Sep 2022</span>
+            </div>
+            <div>
+              <h3>Digital Forensic Analyst</h3>
+              <p class="org">OGIT Forensic Services Sdn Bhd</p>
+              <p>
+                Examinations of computers, phones and storage: acquire, preserve, analyse, present. I flagged threats and gaps and recommended fixes against Bank Negara RMiT and ISO 27001. It is why a bug report from me reads like evidence.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="kit" id="kit">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Kit</p>
+            <h2>Manual testing, with a regression net.</h2>
+          </div>
+        </div>
+        <div class="kit-grid">
+          <article>
+            <h3>Testing</h3>
+            <ul>
+              <li>Test case design</li>
+              <li>Functional, black box</li>
+              <li>Smoke and sanity</li>
+              <li>System and SIT</li>
+              <li>UAT with business users</li>
+              <li>Regression</li>
+              <li>Defect tracking and reporting</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Tools</h3>
+            <ul>
+              <li>JIRA</li>
+              <li>Bugzilla</li>
+              <li>Playwright, used at MIMOS</li>
+              <li>Selenium, self-taught</li>
+              <li>Forensics at OGIT: EnCase, FTK Imager, Axiom, Oxygen, Intella, Maltego</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Training</h3>
+            <ul>
+              <li>ISTQB CTFL training</li>
+              <li>DevSecOps Foundation</li>
+              <li>DevOps Engineering Foundation</li>
+              <li>Hands-on ethical hacking and penetration testing</li>
+              <li>Cybersecurity awareness</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="study" id="study">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Study</p>
+            <h2>Computer science, and forensic computing.</h2>
+          </div>
+        </div>
+        <div class="study-grid">
+          <article>
+            <p class="mono">2019 — 2022</p>
+            <h3>Bachelor of Computer Science (Hons)</h3>
+            <p>University Selangor (UNISEL). First Class Honours. Dean’s list every semester.</p>
+          </article>
+          <article>
+            <p class="mono">2016 — 2018</p>
+            <h3>Diploma in Forensic Computing</h3>
+            <p>Putra Intelek International College. Student council for student affairs, discipline and development, 2017–2018.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <p class="eyebrow">Contact</p>
+        <h2>Have a system that needs a careful pass?</h2>
+        <p>
+          I am based in Rawang, Selangor, and currently a test engineer at MIMOS Network. The CV is the same file as the button below.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="Pranklinne_Devadass_CV.docx" download="Pranklinne_Devadass_CV.docx">Download CV</a>
+          <a class="btn btn-ghost" href="mailto:pranklinne1025@gmail.com">pranklinne1025@gmail.com</a>
+          <a class="btn btn-ghost" href="tel:+601133216383">011-3321 6383</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <span>© <span id="year">2026</span> Pranklinne Devadass</span>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
