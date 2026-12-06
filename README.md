@@ -25,4 +25,4 @@ The site will be at `https://<user>.github.io/<repo>/`.
 
 Copy follows Pranklinne Devadass’s CV. ISTQB CTFL, DevSecOps, DevOps and ethical hacking are training, not passed certifications. e-Vetting 3.0 and the corporate registry are named without an employer, and the page does not invent one.
 
-`Pranklinne_Devadass_CV.docx` is the file behind Download CV.
+`Pranklinne_Devadass_CV.pdf` is the file behind Download CV. Keep `Pranklinne_Devadass_CV.docx` as the editable source and replace the PDF when the CV changes.
